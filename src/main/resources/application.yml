@@ -1,0 +1,16 @@
+server:
+  port: 8082
+spring:
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/bootcamp?useSSL=false&allowPublicKeyRetrieval=true
+    username: usr_bootcamp
+    password: Admin123456
+    pool:
+      enabled: true
+      initial-size: 5
+      max-size: 10
+ms:
+  capacidad:
+    url: http://localhost:8081
+  reporte:
+    url: http://localhost:8083
